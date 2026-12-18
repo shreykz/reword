@@ -52,7 +52,7 @@ theme_override_constants/margin_bottom = 5
 z_index = 2
 custom_minimum_size = Vector2(200, 50)
 layout_mode = 2
-theme_override_colors/default_color = Color(0, 0, 0, 1)
+theme_override_colors/default_color = Color(0.49411765, 0.47058824, 0.8235294, 1)
 theme_override_fonts/normal_font = ExtResource("1_ig7tw")
 theme_override_font_sizes/normal_font_size = 33
 theme_override_font_sizes/bold_font_size = 33
@@ -60,23 +60,53 @@ bbcode_enabled = true
 text = "[b]Reword[/b]"
 vertical_alignment = 1
 
-[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer" unique_id=1860173415]
-custom_minimum_size = Vector2(200, 648)
-offset_right = 40.0
-offset_bottom = 40.0
-
-[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/VBoxContainer" unique_id=1783740965]
-layout_mode = 2
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=1783740965]
+offset_right = 200.0
+offset_bottom = 132.0
 theme_override_constants/margin_left = 20
 theme_override_constants/margin_top = 100
 
-[node name="Button" type="Button" parent="CanvasLayer/VBoxContainer/MarginContainer" unique_id=495144368]
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/MarginContainer" unique_id=1860173415]
+custom_minimum_size = Vector2(200, 648)
+layout_mode = 2
+
+[node name="TranslatePageButton" type="Button" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=495144368]
 layout_mode = 2
 mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(0.019607844, 0.1254902, 0.2901961, 1)
-theme_override_font_sizes/font_size = 19
+theme_override_font_sizes/font_size = 17
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig7tw")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
 theme_override_styles/hover = SubResource("StyleBoxFlat_0xm2m")
 text = "Translate"
+alignment = 0
+
+[node name="MarginContainer2" type="MarginContainer" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=472195258]
+layout_mode = 2
+theme_override_constants/margin_top = 5
+
+[node name="GitHubButton" type="Button" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=1465374304]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.019607844, 0.1254902, 0.2901961, 1)
+theme_override_font_sizes/font_size = 17
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig7tw")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0xm2m")
+text = "GitHub"
+alignment = 0
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=824874775]
+layout_mode = 2
+theme_override_constants/margin_top = 5
+
+[node name="AboutButton" type="Button" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=760078182]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.019607844, 0.1254902, 0.2901961, 1)
+theme_override_font_sizes/font_size = 17
+theme_override_styles/normal = SubResource("StyleBoxFlat_ig7tw")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
+theme_override_styles/hover = SubResource("StyleBoxFlat_0xm2m")
+text = "About"
 alignment = 0
