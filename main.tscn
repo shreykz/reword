@@ -1,6 +1,9 @@
 [gd_scene format=3 uid="uid://cm1u0ygqb5v2s"]
 
 [ext_resource type="FontFile" uid="uid://0i3tmau76jij" path="res://assets/fonts/NotoSans-VariableFont_wdth,wght.ttf" id="1_ig7tw"]
+[ext_resource type="Texture2D" uid="uid://ccjtyvcgrygit" path="res://assets/icons/braces.svg" id="2_h2yge"]
+[ext_resource type="Texture2D" uid="uid://cmgmjin2je5dr" path="res://assets/icons/about.svg" id="3_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://2p5m5ybpyjvn" path="res://translate_page.tscn" id="4_1bvp3"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ig7tw"]
 bg_color = Color(1, 1, 1, 1)
@@ -27,6 +30,9 @@ expand_margin_left = 10.0
 expand_margin_top = 5.0
 expand_margin_right = 10.0
 expand_margin_bottom = 5.0
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ig7tw"]
+load_path = "res://.godot/imported/languages.svg-56669d8409352f683061dd850ad32028.ctex"
 
 [node name="Main" type="Node2D" unique_id=88091139]
 
@@ -61,52 +67,76 @@ text = "[b]Reword[/b]"
 vertical_alignment = 1
 
 [node name="MarginContainer" type="MarginContainer" parent="CanvasLayer" unique_id=1783740965]
-offset_right = 200.0
-offset_bottom = 132.0
-theme_override_constants/margin_left = 20
+offset_right = 220.0
+offset_bottom = 748.0
+theme_override_constants/margin_left = 10
 theme_override_constants/margin_top = 100
 
 [node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/MarginContainer" unique_id=1860173415]
+z_index = 1
 custom_minimum_size = Vector2(200, 648)
 layout_mode = 2
 
 [node name="TranslatePageButton" type="Button" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=495144368]
+custom_minimum_size = Vector2(230, 50)
 layout_mode = 2
 mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(0.019607844, 0.1254902, 0.2901961, 1)
+theme_override_colors/icon_normal_color = Color(0.019607844, 0.1254902, 0.2901961, 1)
 theme_override_font_sizes/font_size = 17
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig7tw")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
 theme_override_styles/hover = SubResource("StyleBoxFlat_0xm2m")
 text = "Translate"
+icon = SubResource("CompressedTexture2D_ig7tw")
 alignment = 0
 
 [node name="MarginContainer2" type="MarginContainer" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=472195258]
 layout_mode = 2
-theme_override_constants/margin_top = 5
+theme_override_constants/margin_top = 4
 
 [node name="GitHubButton" type="Button" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=1465374304]
+custom_minimum_size = Vector2(230, 50)
 layout_mode = 2
 mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(0.019607844, 0.1254902, 0.2901961, 1)
+theme_override_colors/icon_normal_color = Color(0.019607844, 0.1254902, 0.2901961, 1)
 theme_override_font_sizes/font_size = 17
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig7tw")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
 theme_override_styles/hover = SubResource("StyleBoxFlat_0xm2m")
 text = "GitHub"
+icon = ExtResource("2_h2yge")
 alignment = 0
 
 [node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=824874775]
 layout_mode = 2
-theme_override_constants/margin_top = 5
+theme_override_constants/margin_top = 4
 
 [node name="AboutButton" type="Button" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=760078182]
+custom_minimum_size = Vector2(230, 50)
 layout_mode = 2
 mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(0.019607844, 0.1254902, 0.2901961, 1)
+theme_override_colors/icon_normal_color = Color(0.019607844, 0.1254902, 0.2901961, 1)
 theme_override_font_sizes/font_size = 17
 theme_override_styles/normal = SubResource("StyleBoxFlat_ig7tw")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_h2yge")
 theme_override_styles/hover = SubResource("StyleBoxFlat_0xm2m")
 text = "About"
+icon = ExtResource("3_1bvp3")
 alignment = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer" unique_id=1020747250]
+custom_minimum_size = Vector2(250, 648)
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+
+[node name="ColorRect2" type="ColorRect" parent="CanvasLayer/VBoxContainer" unique_id=1964129347]
+custom_minimum_size = Vector2(30.03, 648)
+layout_mode = 2
+mouse_filter = 2
+color = Color(0.92941177, 0.9490196, 0.9372549, 1)
+
+[node name="TranslatePage" parent="CanvasLayer" unique_id=999060550 instance=ExtResource("4_1bvp3")]

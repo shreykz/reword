@@ -1,0 +1,56 @@
+[gd_scene format=3 uid="uid://2p5m5ybpyjvn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pstfx"]
+content_margin_left = 5.0
+bg_color = Color(0.92941177, 0.9490196, 0.9372549, 1)
+
+[node name="TranslatePage" type="CanvasLayer" unique_id=999060550]
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1565942525]
+offset_right = 250.0
+offset_bottom = 648.0
+mouse_filter = 2
+theme_override_constants/margin_left = 250
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer" unique_id=654537158]
+layout_mode = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/MarginContainer" unique_id=1348481597]
+custom_minimum_size = Vector2(900, 648)
+layout_mode = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="MarginContainer/MarginContainer/VBoxContainer" unique_id=787347348]
+layout_mode = 2
+theme_override_colors/default_color = Color(0, 0, 0, 1)
+text = "Choose your languages"
+fit_content = true
+
+[node name="Label" type="Label" parent="MarginContainer/MarginContainer/VBoxContainer" unique_id=1095844076]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.32049116, 0.32049143, 0.32049128, 1)
+theme_override_font_sizes/font_size = 13
+text = "You can switch languages anytime. Translation happens both ways."
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MarginContainer/VBoxContainer" unique_id=1173303101]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1855058993]
+layout_mode = 2
+theme_override_constants/margin_top = 5
+
+[node name="OptionButton" type="OptionButton" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer" unique_id=1056088630]
+custom_minimum_size = Vector2(867, 50)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.21176471, 0.21568628, 0.19607843, 1)
+theme_override_colors/font_hover_color = Color(0.21176471, 0.21568628, 0.19607843, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_pstfx")
+theme_override_styles/hover = SubResource("StyleBoxFlat_pstfx")
+selected = 0
+item_count = 1
+popup/item_0/text = "English"
+popup/item_0/id = 0
