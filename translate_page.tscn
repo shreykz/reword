@@ -41,10 +41,10 @@ content_margin_top = 10.0
 content_margin_right = 40.0
 content_margin_bottom = 10.0
 bg_color = Color(0.6, 0.6, 0.6, 0)
-corner_radius_top_left = 20
-corner_radius_top_right = 20
-corner_radius_bottom_right = 20
-corner_radius_bottom_left = 20
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6msnm"]
 content_margin_left = 40.0
@@ -52,6 +52,10 @@ content_margin_top = 10.0
 content_margin_right = 40.0
 content_margin_bottom = 10.0
 bg_color = Color(0.5647059, 0.7647059, 0.78431374, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t7ict"]
 content_margin_left = 40.0
@@ -59,10 +63,15 @@ content_margin_top = 10.0
 content_margin_right = 40.0
 content_margin_bottom = 10.0
 bg_color = Color(0.6745098, 0.8235294, 0.92941177, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ih76w"]
 content_margin_left = 20.0
 content_margin_right = 20.0
+bg_color = Color(0.15294118, 0.4627451, 0.91764706, 1)
 corner_radius_top_left = 10
 corner_radius_top_right = 10
 corner_radius_bottom_right = 10
@@ -71,6 +80,7 @@ corner_radius_bottom_left = 10
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4dovc"]
 content_margin_left = 20.0
 content_margin_right = 20.0
+bg_color = Color(0.15294118, 0.4627451, 0.91764706, 0.5647059)
 corner_radius_top_left = 10
 corner_radius_top_right = 10
 corner_radius_bottom_right = 10
@@ -79,6 +89,7 @@ corner_radius_bottom_left = 10
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_h5pp6"]
 content_margin_left = 20.0
 content_margin_right = 20.0
+bg_color = Color(0.15294118, 0.4627451, 0.91764706, 1)
 corner_radius_top_left = 10
 corner_radius_top_right = 10
 corner_radius_bottom_right = 10
@@ -178,10 +189,13 @@ placeholder_text = "ex. આ માછલીને શું કહેવાય �
 layout_mode = 2
 theme_override_constants/margin_top = 5
 
-[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=183913567]
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=1982454190]
 layout_mode = 2
 
-[node name="SwapButton" type="Button" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=811731777]
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=183913567]
+layout_mode = 2
+
+[node name="SwapButton" type="Button" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=811731777]
 layout_mode = 2
 mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(0.12156863, 0.3372549, 0.4509804, 1)
@@ -198,14 +212,33 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_6msnm")
 theme_override_styles/hover = SubResource("StyleBoxFlat_t7ict")
 text = "Swap"
 
-[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=1039293501]
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1039293501]
 layout_mode = 2
-theme_override_constants/margin_left = 10
+theme_override_constants/margin_left = 5
 
-[node name="LoadTranslationButton" type="Button" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/HBoxContainer" unique_id=1806118454]
+[node name="LoadTranslationButton" type="Button" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1806118454]
 layout_mode = 2
 mouse_default_cursor_shape = 2
 theme_override_styles/normal = SubResource("StyleBoxFlat_ih76w")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_4dovc")
 theme_override_styles/hover = SubResource("StyleBoxFlat_h5pp6")
 text = "Load Translation"
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=1948271693]
+layout_mode = 2
+theme_override_constants/margin_top = 10
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/MarginContainer" unique_id=1934381242]
+layout_mode = 2
+
+[node name="CheckButton" type="CheckButton" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/MarginContainer/HBoxContainer2" unique_id=392366656]
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.10748, 0.107479624, 0.107479714, 1)
+theme_override_colors/font_focus_color = Color(0.105882354, 0.105882354, 0.105882354, 1)
+theme_override_colors/font_pressed_color = Color(0.105882354, 0.105882354, 0.105882354, 1)
+theme_override_colors/font_hover_color = Color(0.105882354, 0.105882354, 0.105882354, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.105882354, 0.105882354, 0.105882354, 1)
+theme_override_font_sizes/font_size = 15
+theme_override_colors/button_checked_color = Color(0.15294118, 0.4627451, 0.91764706, 1)
+text = "Automatically Sync"
