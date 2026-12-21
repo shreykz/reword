@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cm1u0ygqb5v2s"]
 
 [ext_resource type="FontFile" uid="uid://0i3tmau76jij" path="res://assets/fonts/NotoSans-VariableFont_wdth,wght.ttf" id="1_ig7tw"]
+[ext_resource type="Script" uid="uid://d3wlso8xts5ke" path="res://main.gd" id="1_lquwl"]
 [ext_resource type="Texture2D" uid="uid://ccjtyvcgrygit" path="res://assets/icons/braces.svg" id="2_h2yge"]
 [ext_resource type="Texture2D" uid="uid://cmgmjin2je5dr" path="res://assets/icons/about.svg" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://2p5m5ybpyjvn" path="res://translate_page.tscn" id="4_1bvp3"]
@@ -36,6 +37,7 @@ expand_margin_bottom = 5.0
 load_path = "res://.godot/imported/languages.svg-56669d8409352f683061dd850ad32028.ctex"
 
 [node name="Main" type="Node2D" unique_id=88091139]
+script = ExtResource("1_lquwl")
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1977467609]
 
