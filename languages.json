@@ -1,0 +1,282 @@
+[
+  {
+    "name": "Afrikaans",
+    "native": "Afrikaans"
+  },
+  {
+    "name": "Amharic",
+    "native": "አማርኛ"
+  },
+  {
+    "name": "Arabic",
+    "native": "العربية"
+  },
+  {
+    "name": "Armenian",
+    "native": "Հայերեն"
+  },
+  {
+    "name": "Azerbaijani",
+    "native": "Azərbaycan"
+  },
+  {
+    "name": "Bengali",
+    "native": "বাংলা"
+  },
+  {
+    "name": "Bulgarian",
+    "native": "Български"
+  },
+  {
+    "name": "Burmese",
+    "native": "မြန်မာ"
+  },
+  {
+    "name": "Catalan",
+    "native": "Català"
+  },
+  {
+    "name": "Chinese (Simplified)",
+    "native": "简体中文"
+  },
+  {
+    "name": "Chinese (Traditional)",
+    "native": "繁體中文"
+  },
+  {
+    "name": "Croatian",
+    "native": "Hrvatski"
+  },
+  {
+    "name": "Czech",
+    "native": "Čeština"
+  },
+  {
+    "name": "Danish",
+    "native": "Dansk"
+  },
+  {
+    "name": "Dutch",
+    "native": "Nederlands"
+  },
+  {
+    "name": "English",
+    "native": "English"
+  },
+  {
+    "name": "Esperanto",
+    "native": "Esperanto"
+  },
+  {
+    "name": "Filipino",
+    "native": "Filipino"
+  },
+  {
+    "name": "Finnish",
+    "native": "Suomi"
+  },
+  {
+    "name": "French",
+    "native": "Français"
+  },
+  {
+    "name": "Georgian",
+    "native": "ქართული"
+  },
+  {
+    "name": "German",
+    "native": "Deutsch"
+  },
+  {
+    "name": "Greek",
+    "native": "Ελληνικά"
+  },
+  {
+    "name": "Gujarati",
+    "native": "ગુજરાતી"
+  },
+  {
+    "name": "Haitian Creole",
+    "native": "Kreyòl ayisyen"
+  },
+  {
+    "name": "Hebrew",
+    "native": "עברית"
+  },
+  {
+    "name": "Hindi",
+    "native": "हिन्दी"
+  },
+  {
+    "name": "Hungarian",
+    "native": "Magyar"
+  },
+  {
+    "name": "Icelandic",
+    "native": "Íslenska"
+  },
+  {
+    "name": "Igbo",
+    "native": "Igbo"
+  },
+  {
+    "name": "Indonesian",
+    "native": "Bahasa Indonesia"
+  },
+  {
+    "name": "Irish",
+    "native": "Gaeilge"
+  },
+  {
+    "name": "Italian",
+    "native": "Italiano"
+  },
+  {
+    "name": "Japanese",
+    "native": "日本語"
+  },
+  {
+    "name": "Kannada",
+    "native": "ಕನ್ನಡ"
+  },
+  {
+    "name": "Kazakh",
+    "native": "Қазақ"
+  },
+  {
+    "name": "Khmer",
+    "native": "ខ្មែរ"
+  },
+  {
+    "name": "Korean",
+    "native": "한국어"
+  },
+  {
+    "name": "Lao",
+    "native": "ລາວ"
+  },
+  {
+    "name": "Latin",
+    "native": "Latina"
+  },
+  {
+    "name": "Malay",
+    "native": "Bahasa Melayu"
+  },
+  {
+    "name": "Malayalam",
+    "native": "മലയാളം"
+  },
+  {
+    "name": "Marathi",
+    "native": "मराठी"
+  },
+  {
+    "name": "Mongolian",
+    "native": "Монгол"
+  },
+  {
+    "name": "Nepali",
+    "native": "नेपाली"
+  },
+  {
+    "name": "Norwegian",
+    "native": "Norsk"
+  },
+  {
+    "name": "Persian",
+    "native": "فارسی"
+  },
+  {
+    "name": "Polish",
+    "native": "Polski"
+  },
+  {
+    "name": "Portuguese",
+    "native": "Português"
+  },
+  {
+    "name": "Punjabi",
+    "native": "ਪੰਜਾਬੀ"
+  },
+  {
+    "name": "Romanian",
+    "native": "Română"
+  },
+  {
+    "name": "Russian",
+    "native": "Русский"
+  },
+  {
+    "name": "Sanskrit",
+    "native": "संस्कृतम्"
+  },
+  {
+    "name": "Serbian",
+    "native": "Српски"
+  },
+  {
+    "name": "Sinhala",
+    "native": "සිංහල"
+  },
+  {
+    "name": "Slovak",
+    "native": "Slovenčina"
+  },
+  {
+    "name": "Spanish",
+    "native": "Español"
+  },
+  {
+    "name": "Swahili",
+    "native": "Kiswahili"
+  },
+  {
+    "name": "Swedish",
+    "native": "Svenska"
+  },
+  {
+    "name": "Tamil",
+    "native": "தமிழ்"
+  },
+  {
+    "name": "Telugu",
+    "native": "తెలుగు"
+  },
+  {
+    "name": "Thai",
+    "native": "ไทย"
+  },
+  {
+    "name": "Turkish",
+    "native": "Türkçe"
+  },
+  {
+    "name": "Ukrainian",
+    "native": "Українська"
+  },
+  {
+    "name": "Urdu",
+    "native": "اردو"
+  },
+  {
+    "name": "Uzbek",
+    "native": "Oʻzbek"
+  },
+  {
+    "name": "Vietnamese",
+    "native": "Tiếng Việt"
+  },
+  {
+    "name": "Welsh",
+    "native": "Cymraeg"
+  },
+  {
+    "name": "Yoruba",
+    "native": "Yorùbá"
+  },
+  {
+    "name": "Zulu",
+    "native": "isiZulu"
+  }
+]

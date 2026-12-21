@@ -5,6 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://ccjtyvcgrygit" path="res://assets/icons/braces.svg" id="2_h2yge"]
 [ext_resource type="Texture2D" uid="uid://cmgmjin2je5dr" path="res://assets/icons/about.svg" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://2p5m5ybpyjvn" path="res://translate_page.tscn" id="4_1bvp3"]
+[ext_resource type="Script" uid="uid://c0s4f8f0ihgt6" path="res://git_hub_button.gd" id="4_7mycd"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ig7tw"]
 bg_color = Color(1, 1, 1, 1)
@@ -111,6 +112,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_0xm2m")
 text = "GitHub"
 icon = ExtResource("2_h2yge")
 alignment = 0
+script = ExtResource("4_7mycd")
 
 [node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/MarginContainer/VBoxContainer" unique_id=824874775]
 layout_mode = 2

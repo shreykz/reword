@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://2p5m5ybpyjvn"]
 
 [ext_resource type="Texture2D" uid="uid://d0cmmw8qrmc1e" path="res://assets/icons/swap.svg" id="1_rtv2y"]
+[ext_resource type="Script" uid="uid://r25syqgr8sr2" path="res://load_translation_button.gd" id="2_66iym"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_pstfx"]
 content_margin_left = 5.0
@@ -139,7 +140,8 @@ theme_override_constants/margin_top = 10
 layout_mode = 2
 theme_override_constants/separation = 0
 
-[node name="OptionButton" type="OptionButton" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=1056088630]
+[node name="LangPickerOne" type="OptionButton" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=1056088630]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(867, 50)
 layout_mode = 2
 mouse_default_cursor_shape = 2
@@ -152,7 +154,7 @@ item_count = 1
 popup/item_0/text = "English"
 popup/item_0/id = 0
 
-[node name="TextEdit" type="TextEdit" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=2143697646]
+[node name="TextBoxOne" type="TextEdit" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=2143697646]
 custom_minimum_size = Vector2(0, 180)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.12225252, 0.122252144, 0.12225222, 1)
@@ -162,7 +164,8 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_rtv2y")
 theme_override_styles/focus = SubResource("StyleBoxFlat_66iym")
 placeholder_text = "ex. What's this variety of fish called?"
 
-[node name="OptionButton2" type="OptionButton" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=1298918676]
+[node name="LangPickerTwo" type="OptionButton" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=1298918676]
+unique_name_in_owner = true
 custom_minimum_size = Vector2(867, 50)
 layout_mode = 2
 mouse_default_cursor_shape = 2
@@ -175,7 +178,7 @@ item_count = 1
 popup/item_0/text = "Gujarati"
 popup/item_0/id = 0
 
-[node name="TextEdit2" type="TextEdit" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=215225139]
+[node name="TextBoxTwo" type="TextEdit" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer" unique_id=215225139]
 custom_minimum_size = Vector2(0, 180)
 layout_mode = 2
 theme_override_colors/font_color = Color(0.12225252, 0.122252144, 0.12225222, 1)
@@ -223,6 +226,7 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_ih76w")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_4dovc")
 theme_override_styles/hover = SubResource("StyleBoxFlat_h5pp6")
 text = "Load Translation"
+script = ExtResource("2_66iym")
 
 [node name="MarginContainer" type="MarginContainer" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer" unique_id=1948271693]
 layout_mode = 2
@@ -232,6 +236,7 @@ theme_override_constants/margin_top = 10
 layout_mode = 2
 
 [node name="CheckButton" type="CheckButton" parent="MarginContainer/MarginContainer/VBoxContainer/HBoxContainer/MarginContainer/VBoxContainer/MarginContainer/VBoxContainer/MarginContainer/HBoxContainer2" unique_id=392366656]
+visible = false
 layout_mode = 2
 mouse_default_cursor_shape = 2
 theme_override_colors/font_color = Color(0.10748, 0.107479624, 0.107479714, 1)

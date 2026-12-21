@@ -2,3 +2,6 @@
 .godot/
 /android/
 .env*
+secrets.gd
+secrets.gd
+secrets.gd.uid
