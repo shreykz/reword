@@ -1,5 +1,6 @@
-# [reword](https://github.com/shreykz/reword)
+# [reword](https://shreykz.itch.io/reword)
 
+[web playable demo link](https://shreykz.itch.io/reword)
 <img width="1152" height="648" alt="Screenshot from 2026-12-23 12-19-54" src="https://github.com/user-attachments/assets/d1f50d4f-90c0-430e-8489-69d3c9f3f9ac" />
 
 
